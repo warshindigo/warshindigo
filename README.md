@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi I'm Warsh 👋
 
-<!--
-**warshindigo/warshindigo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in AI, Machine Learning and Data Analytics, with a focus on using data to solve real-world problems.
 
-Here are some ideas to get you started:
+🔭 Currently Working On
+Building practical machine learning and data analytics projects.
+Improving my Python, SQL and model development skills.
+Expanding my GitHub portfolio with real-world datasets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+Languages: Python, SQL, R
+Data Analysis: Pandas, NumPy, Tableau
+Machine Learning: Scikit-learn, XGBoost
+Tools: Git, GitHub, Google Colab
+
+📌 Featured Projects
+Telco Customer Churn Prediction – Machine learning models for customer churn prediction.
+Pokémon Card Market Intelligence – Data analysis and market insights using Python.
+
+📫 Get in Touch
+Email: tuwanwarshath@outlook.com
+LinkedIn: [Add your LinkedIn profile]
+GitHub: @warshindigo
